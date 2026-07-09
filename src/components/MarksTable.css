@@ -1,0 +1,79 @@
+.marks-table-wrapper {
+  padding: 0;
+  overflow: hidden;
+}
+
+.marks-table__scroll {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.marks-table {
+  min-width: 700px;
+}
+
+.marks-table__caption {
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-align: left;
+  padding: 1rem 1.5rem;
+  border-bottom: 1px solid var(--color-border);
+  color: var(--color-text-secondary);
+  caption-side: top;
+}
+
+.marks-table thead tr {
+  background: rgba(255, 255, 255, 0.03);
+}
+
+.marks-table th,
+.marks-table td {
+  padding: 0.75rem 1rem;
+}
+
+.marks-table th:first-child,
+.marks-table td:first-child {
+  padding-left: 1.5rem;
+}
+
+.marks-table th:last-child,
+.marks-table td:last-child {
+  padding-right: 1.5rem;
+}
+
+.marks-table__row--fail {
+  background: rgba(239, 68, 68, 0.04);
+}
+
+.marks-table__subject-name {
+  max-width: 220px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  font-size: 0.9rem;
+}
+
+.marks-table__total {
+  font-size: 1rem;
+}
+
+.marks-table__grade {
+  font-weight: 700;
+  font-size: 1rem;
+  font-family: 'JetBrains Mono', monospace;
+}
+
+.text-center { text-align: center; }
+.text-muted { color: var(--color-muted); font-size: 0.875rem; }
+.text-subtle { color: var(--color-subtle); font-size: 0.75rem; margin-left: 1px; }
+.text-fail { color: var(--color-fail); }
+
+.marks-table__legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem 2rem;
+  padding: 0.875rem 1.5rem;
+  border-top: 1px solid var(--color-border);
+  font-size: 0.78rem;
+  color: var(--color-subtle);
+}

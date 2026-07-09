@@ -1,0 +1,82 @@
+.result-card {
+  padding: 0;
+  overflow: hidden;
+}
+
+.result-card__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+  padding: 1.5rem;
+  background: linear-gradient(135deg, rgba(59, 130, 246, 0.1), rgba(139, 92, 246, 0.1));
+  border-bottom: 1px solid var(--color-border);
+}
+
+.result-card__name {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: 0.25rem;
+}
+
+.result-card__usn {
+  font-size: 0.95rem;
+  color: var(--color-muted);
+  margin-bottom: 0.125rem;
+}
+
+.result-card__semester {
+  font-size: 0.875rem;
+  color: var(--color-muted);
+}
+
+.result-card__scores {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 0;
+  padding: 0;
+}
+
+.result-card__score-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 1.5rem 1rem;
+  border-right: 1px solid var(--color-border);
+  text-align: center;
+  transition: background var(--transition);
+}
+
+.result-card__score-item:last-child {
+  border-right: none;
+}
+
+.result-card__score-item:hover {
+  background: rgba(255, 255, 255, 0.03);
+}
+
+.result-card__score-label {
+  font-size: 0.72rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--color-muted);
+  margin-bottom: 0.375rem;
+}
+
+.result-card__score-value {
+  font-size: 2rem;
+  font-weight: 700;
+  line-height: 1;
+  font-family: 'JetBrains Mono', monospace;
+}
+
+.result-card__score-item--sgpa-gold .result-card__score-value { color: var(--color-sgpa-gold); }
+.result-card__score-item--sgpa-green .result-card__score-value { color: var(--color-sgpa-green); }
+.result-card__score-item--sgpa-blue .result-card__score-value { color: var(--color-sgpa-blue); }
+.result-card__score-item--sgpa-red .result-card__score-value { color: var(--color-sgpa-red); }
+.result-card__score-item--percentage .result-card__score-value {
+  font-size: 1.5rem;
+  color: var(--color-text-secondary);
+}

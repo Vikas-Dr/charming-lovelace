@@ -1,0 +1,113 @@
+.result-page {
+  padding: 2rem 0 4rem;
+}
+
+.result-page__inner {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  max-width: 900px;
+}
+
+/* Breadcrumb */
+.result-page__breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.875rem;
+}
+
+.result-page__breadcrumb-link {
+  color: var(--color-muted);
+  text-decoration: none;
+  transition: color var(--transition);
+}
+
+.result-page__breadcrumb-link:hover {
+  color: var(--color-primary);
+}
+
+.result-page__breadcrumb-sep {
+  color: var(--color-subtle);
+}
+
+.result-page__breadcrumb-usn {
+  color: var(--color-text-secondary);
+  font-size: 0.82rem;
+}
+
+/* Meta tags */
+.result-page__meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.result-page__meta-tag {
+  display: inline-flex;
+  padding: 0.25rem 0.75rem;
+  background: var(--color-surface-raised);
+  border: 1px solid var(--color-border);
+  border-radius: 100px;
+  font-size: 0.78rem;
+  font-weight: 500;
+  color: var(--color-muted);
+}
+
+/* Results area */
+.result-page__results {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+/* Actions */
+.result-page__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+/* Print note */
+.result-page__official-note {
+  font-size: 0.82rem;
+  color: var(--color-subtle);
+  padding: 0.75rem 1rem;
+  border-left: 3px solid rgba(245, 158, 11, 0.4);
+  background: rgba(245, 158, 11, 0.04);
+  border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+}
+
+.result-page__official-note a {
+  color: var(--color-absent);
+}
+
+/* No params */
+.result-page__no-params {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  padding: 2rem 0;
+}
+
+.result-page__no-params-title {
+  font-size: 2rem;
+}
+
+.result-page__no-params-sub {
+  color: var(--color-muted);
+  margin-top: -0.5rem;
+}
+
+/* Print styles */
+@media print {
+  .result-page__breadcrumb,
+  .result-page__actions,
+  .result-page__official-note,
+  .result-page__meta { display: none; }
+
+  .result-page {
+    padding: 0;
+    color: black;
+  }
+}
