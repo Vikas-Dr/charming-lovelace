@@ -4,8 +4,9 @@
 
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
 
-/* ---- Design Tokens ---- */
-:root {
+/* ---- Design Tokens (Dark Theme — default) ---- */
+:root,
+[data-theme="dark"] {
   /* Brand Colors */
   --color-primary: #3b82f6;
   --color-primary-dark: #1d4ed8;
@@ -14,25 +15,25 @@
   --color-accent-dark: #6d28d9;
 
   /* Backgrounds */
-  --color-bg: #0f172a;
-  --color-surface: #1e293b;
-  --color-surface-raised: #334155;
+  --color-bg: #0b1120;
+  --color-surface: #1a2332;
+  --color-surface-raised: #253344;
   --color-border: rgba(148, 163, 184, 0.15);
   --color-border-strong: rgba(148, 163, 184, 0.3);
 
   /* Text */
-  --color-text: #f8fafc;
+  --color-text: #f1f7fc;
   --color-text-secondary: #cbd5e1;
   --color-muted: #94a3b8;
   --color-subtle: #64748b;
 
   /* Status */
   --color-pass: #22c55e;
-  --color-pass-bg: rgba(34, 197, 94, 0.1);
+  --color-pass-bg: rgba(34, 197, 94, 0.12);
   --color-fail: #ef4444;
-  --color-fail-bg: rgba(239, 68, 68, 0.1);
+  --color-fail-bg: rgba(239, 68, 68, 0.12);
   --color-absent: #f59e0b;
-  --color-absent-bg: rgba(245, 158, 11, 0.1);
+  --color-absent-bg: rgba(245, 158, 11, 0.12);
 
   /* SGPA Colors */
   --color-sgpa-gold: #fbbf24;
@@ -51,6 +52,45 @@
   --shadow-glow: 0 0 40px var(--color-primary-glow);
   --transition: 0.2s ease;
   --transition-slow: 0.35s ease;
+  --glass-bg: rgba(26, 35, 50, 0.72);
+}
+
+/* ---- Light Theme Tokens ---- */
+[data-theme="light"] {
+  --color-primary: #2563eb;
+  --color-primary-dark: #1d4ed8;
+  --color-primary-glow: rgba(37, 99, 235, 0.2);
+  --color-accent: #7c3aed;
+  --color-accent-dark: #6d28d9;
+
+  --color-bg: #f0f4f8;
+  --color-surface: #ffffff;
+  --color-surface-raised: #e2e8f0;
+  --color-border: rgba(0, 0, 0, 0.08);
+  --color-border-strong: rgba(0, 0, 0, 0.15);
+
+  --color-text: #0f172a;
+  --color-text-secondary: #1e293b;
+  --color-muted: #475569;
+  --color-subtle: #64748b;
+
+  --color-pass: #16a34a;
+  --color-pass-bg: rgba(22, 163, 74, 0.1);
+  --color-fail: #dc2626;
+  --color-fail-bg: rgba(220, 38, 38, 0.1);
+  --color-absent: #d97706;
+  --color-absent-bg: rgba(217, 119, 6, 0.1);
+
+  --color-sgpa-gold: #d97706;
+  --color-sgpa-green: #16a34a;
+  --color-sgpa-blue: #2563eb;
+  --color-sgpa-red: #dc2626;
+
+  --shadow-sm: 0 1px 6px rgba(0, 0, 0, 0.06);
+  --shadow: 0 4px 24px rgba(0, 0, 0, 0.08);
+  --shadow-lg: 0 8px 48px rgba(0, 0, 0, 0.1);
+  --shadow-glow: 0 0 40px rgba(37, 99, 235, 0.15);
+  --glass-bg: rgba(255, 255, 255, 0.72);
 }
 
 /* ---- Reset & Base ---- */
@@ -60,8 +100,21 @@
   padding: 0;
 }
 
+/* Smooth theme transitions on all color/bg/border properties */
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    transition: background-color 0.3s ease, color 0.3s ease;
+  }
+  *, *::before, *::after {
+    transition-property: background-color, border-color, color, box-shadow;
+    transition-duration: 0.2s;
+    transition-timing-function: ease;
+  }
+}
+
 html {
   scroll-behavior: smooth;
+  background-color: var(--color-bg);
 }
 
 body {
@@ -83,6 +136,12 @@ body {
 
 .main-content {
   flex: 1;
+}
+
+@media (max-width: 767px) {
+  .main-content {
+    padding-bottom: 72px;
+  }
 }
 
 /* ---- Container ---- */
@@ -283,10 +342,10 @@ select.input {
 
 /* ---- Glassmorphism utility ---- */
 .glass {
-  background: rgba(30, 41, 59, 0.7);
+  background: var(--glass-bg);
   backdrop-filter: blur(16px);
   -webkit-backdrop-filter: blur(16px);
-  border: 1px solid var(--color-border);
+  border-bottom: 1px solid var(--color-border);
 }
 
 /* ---- Gradient text ---- */

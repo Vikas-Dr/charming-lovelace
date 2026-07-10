@@ -99,6 +99,20 @@
   margin-top: -0.5rem;
 }
 
+/* Section Titles within Result Details */
+.result-page__section-title {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--color-text);
+  margin-top: 1.75rem;
+  margin-bottom: 0.75rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  border-bottom: 1px solid var(--color-border);
+  padding-bottom: 0.5rem;
+}
+
 /* Print styles */
 @media print {
   .result-page__breadcrumb,

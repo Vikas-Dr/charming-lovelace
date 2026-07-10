@@ -1,0 +1,105 @@
+.compare-page {
+  padding: 2rem 0 4rem;
+}
+
+.compare-page__inner {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  max-width: 960px;
+}
+
+/* Breadcrumb */
+.compare-page__breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.875rem;
+}
+
+.compare-page__breadcrumb-link {
+  color: var(--color-muted);
+  text-decoration: none;
+  transition: color var(--transition);
+}
+
+.compare-page__breadcrumb-link:hover {
+  color: var(--color-primary);
+}
+
+.compare-page__breadcrumb-sep {
+  color: var(--color-subtle);
+}
+
+.compare-page__breadcrumb-current {
+  color: var(--color-text-secondary);
+  font-size: 0.82rem;
+}
+
+/* Page Header */
+.compare-page__header {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+  padding: 1.5rem;
+  background: linear-gradient(135deg, rgba(99, 102, 241, 0.08), rgba(139, 92, 246, 0.06));
+  border: 1px solid rgba(99, 102, 241, 0.2);
+  border-radius: var(--radius);
+}
+
+.compare-page__header-icon {
+  font-size: 2.5rem;
+  line-height: 1;
+  flex-shrink: 0;
+  margin-top: 0.2rem;
+}
+
+.compare-page__title {
+  font-size: 1.75rem;
+  font-weight: 800;
+  color: var(--color-text);
+  margin: 0 0 0.35rem;
+  line-height: 1.2;
+}
+
+.compare-page__subtitle {
+  font-size: 0.9rem;
+  color: var(--color-muted);
+  margin: 0;
+  line-height: 1.5;
+}
+
+.compare-page__subtitle strong {
+  color: var(--color-primary);
+}
+
+/* Tip card */
+.compare-page__tip {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+  padding: 0.875rem 1.25rem;
+  background: rgba(245, 158, 11, 0.06);
+  border: 1px solid rgba(245, 158, 11, 0.25);
+  border-radius: var(--radius-sm);
+  font-size: 0.875rem;
+  color: var(--color-text-secondary);
+  line-height: 1.5;
+}
+
+.compare-page__tip-icon {
+  font-size: 1.1rem;
+  flex-shrink: 0;
+  margin-top: 0.05rem;
+}
+
+.compare-page__tip strong {
+  color: var(--color-text);
+}
+
+/* CTA button row */
+.compare-page__cta {
+  display: flex;
+  justify-content: flex-start;
+  padding-top: 0.5rem;
+}

@@ -1,3 +1,4 @@
+import { sgpaToPercentage } from '../utils/format';
 import './ResultCard.css';
 
 function getSGPAColor(sgpa) {
@@ -8,7 +9,7 @@ function getSGPAColor(sgpa) {
   return 'sgpa-red';
 }
 
-export default function ResultCard({ studentName, usn, semester, sgpa, cgpa, resultStatus }) {
+export default function ResultCard({ studentName, usn, semester, sgpa, cgpa, resultStatus, totalCredits, earnedCredits }) {
   const statusClass = resultStatus === 'PASS' ? 'badge-pass' : resultStatus === 'FAIL' ? 'badge-fail' : 'badge-absent';
   const sgpaColorClass = getSGPAColor(sgpa);
 
@@ -32,6 +33,14 @@ export default function ResultCard({ studentName, usn, semester, sgpa, cgpa, res
           <span className="result-card__score-label">SGPA</span>
           <span className="result-card__score-value">{sgpa}</span>
         </div>
+
+        {totalCredits !== undefined && (
+          <div className="result-card__score-item result-card__score-item--credits">
+            <span className="result-card__score-label">Credits (Earned/Total)</span>
+            <span className="result-card__score-value">{earnedCredits} / {totalCredits}</span>
+          </div>
+        )}
+
         {cgpa && (
           <div className="result-card__score-item">
             <span className="result-card__score-label">CGPA</span>
@@ -41,7 +50,7 @@ export default function ResultCard({ studentName, usn, semester, sgpa, cgpa, res
         <div className="result-card__score-item result-card__score-item--percentage">
           <span className="result-card__score-label">Percentage (est.)</span>
           <span className="result-card__score-value">
-            {((parseFloat(sgpa) / 10) * 100 - 7.5).toFixed(1)}%
+            {sgpaToPercentage(sgpa)}
           </span>
         </div>
       </div>

@@ -12,7 +12,7 @@ export default defineConfig(({ mode }) => {
       proxy: {
         // Proxy /api requests to the VTU backend during development
         '/api': {
-          target: env.VITE_VTU_API_BASE_URL || 'http://localhost:3001',
+          target: env.VITE_PROXY_TARGET || 'http://localhost:3001',
           changeOrigin: true,
           rewrite: (path) => path.replace(/^\/api/, ''),
         },

@@ -1,0 +1,202 @@
+/* ---- Skeleton Base ---- */
+@keyframes shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+.skeleton-block {
+  background: linear-gradient(
+    90deg,
+    var(--color-surface-raised) 25%,
+    var(--color-surface) 50%,
+    var(--color-surface-raised) 75%
+  );
+  background-size: 200% 100%;
+  animation: shimmer 1.5s ease-in-out infinite;
+  border-radius: var(--radius-sm);
+  line-height: 1;
+}
+
+/* ---- Result Card Skeleton ---- */
+.skeleton-card__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.skeleton-card__info {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  flex: 1;
+}
+
+.skeleton-text--name {
+  height: 1.4rem;
+  width: 55%;
+}
+
+.skeleton-text--usn {
+  height: 1rem;
+  width: 30%;
+}
+
+.skeleton-text--sem {
+  height: 0.85rem;
+  width: 20%;
+}
+
+.skeleton-badge {
+  height: 1.6rem;
+  width: 4rem;
+  border-radius: 100px;
+  flex-shrink: 0;
+}
+
+.skeleton-card__scores {
+  display: flex;
+  gap: 1rem;
+}
+
+.skeleton-score-box {
+  flex: 1;
+  height: 4.5rem;
+  border-radius: var(--radius);
+}
+
+/* ---- Table Skeleton ---- */
+.skeleton-table__caption {
+  height: 1.2rem;
+  width: 25%;
+  margin-bottom: 1rem;
+}
+
+.skeleton-table__header,
+.skeleton-table__row {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.65rem 0.5rem;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.skeleton-table__th {
+  height: 0.75rem;
+}
+
+.skeleton-table__td {
+  height: 0.85rem;
+}
+
+/* Column width distribution mimicking the real table: #(3%), Code(12%), Name(30%), IA(8%), SEE(8%), Total(8%), Grade(8%), Status(10%) */
+.skeleton-table__th--1,
+.skeleton-table__td--1 { width: 3%; }
+.skeleton-table__th--2,
+.skeleton-table__td--2 { width: 12%; }
+.skeleton-table__th--3,
+.skeleton-table__td--3 { width: 30%; }
+.skeleton-table__th--4,
+.skeleton-table__td--4 { width: 8%; }
+.skeleton-table__th--5,
+.skeleton-table__td--5 { width: 8%; }
+.skeleton-table__th--6,
+.skeleton-table__td--6 { width: 8%; }
+.skeleton-table__th--7,
+.skeleton-table__td--7 { width: 8%; }
+.skeleton-table__th--8,
+.skeleton-table__td--8 { width: 10%; }
+
+.skeleton-table__legend {
+  display: flex;
+  gap: 1.5rem;
+  margin-top: 1rem;
+  padding-top: 0.75rem;
+}
+
+.skeleton-text--legend {
+  height: 0.8rem;
+  width: 15%;
+}
+
+/* ---- Chart Skeleton ---- */
+.skeleton-chart__tabs {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 1.25rem;
+}
+
+.skeleton-chart__tab {
+  height: 2.2rem;
+  width: 8rem;
+  border-radius: var(--radius);
+}
+
+.skeleton-chart__area {
+  padding: 0.5rem 0;
+}
+
+.skeleton-chart__bars {
+  display: flex;
+  justify-content: space-around;
+  align-items: flex-end;
+  gap: 0.75rem;
+  height: 200px;
+  padding: 0 0.5rem;
+}
+
+.skeleton-chart__bar-group {
+  display: flex;
+  gap: 4px;
+  align-items: flex-end;
+  flex: 1;
+}
+
+.skeleton-chart__bar {
+  flex: 1;
+  border-radius: 3px;
+}
+
+.skeleton-chart__bar--ia {
+  height: 70%;
+  max-width: 18px;
+}
+
+.skeleton-chart__bar--see {
+  height: 85%;
+  max-width: 18px;
+}
+
+/* Vary bar heights slightly for realism */
+.skeleton-chart__bar-group:nth-child(1) .skeleton-chart__bar--ia { height: 55%; }
+.skeleton-chart__bar-group:nth-child(1) .skeleton-chart__bar--see { height: 65%; }
+.skeleton-chart__bar-group:nth-child(2) .skeleton-chart__bar--ia { height: 75%; }
+.skeleton-chart__bar-group:nth-child(2) .skeleton-chart__bar--see { height: 80%; }
+.skeleton-chart__bar-group:nth-child(3) .skeleton-chart__bar--ia { height: 65%; }
+.skeleton-chart__bar-group:nth-child(3) .skeleton-chart__bar--see { height: 90%; }
+.skeleton-chart__bar-group:nth-child(4) .skeleton-chart__bar--ia { height: 80%; }
+.skeleton-chart__bar-group:nth-child(4) .skeleton-chart__bar--see { height: 70%; }
+.skeleton-chart__bar-group:nth-child(5) .skeleton-chart__bar--ia { height: 60%; }
+.skeleton-chart__bar-group:nth-child(5) .skeleton-chart__bar--see { height: 75%; }
+.skeleton-chart__bar-group:nth-child(6) .skeleton-chart__bar--ia { height: 85%; }
+.skeleton-chart__bar-group:nth-child(6) .skeleton-chart__bar--see { height: 95%; }
+
+.skeleton-chart__legend-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.skeleton-chart__legend-dot {
+  width: 0.75rem;
+  height: 0.75rem;
+  border-radius: 50%;
+}
+
+.skeleton-text--legend-sm {
+  height: 0.75rem;
+  width: 5rem;
+}
